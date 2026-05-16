@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.anikketahire.classregister",
+    "sha256_cert_fingerprints": ["10:79:0A:31:AA:AB:E9:91:DE:D7:70:36:9D:58:49:AC:EB:DC:23:97:45:1E:E3:BF:B2:98:36:FE:CF:F4:8A:9D"]
+  }
+}]
